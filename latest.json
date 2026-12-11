@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "1.1.22",
-  "url": "https://github.com/djha6638-bossDK/bossdk-player-releases/releases/download/v1.1.22-30/bossdk-player-1.1.22-30.apk",
-  "sha256": "645680f937d0dca86aaf4ed31c1e72b9d689066d68fcd3d7340393853799190f",
-  "sizeBytes": 84951886,
+  "url": "https://github.com/djha6638-bossDK/bossdk-player-releases/releases/download/v1.1.22-31/bossdk-player-1.1.22-31.apk",
+  "sha256": "aaec6336646c264f04c0dec54c4b2847cc21386a311cefe222b766df5f06b32f",
+  "sizeBytes": 84952410,
   "certSha256": "a3b45b8b68619bb937e581068d5c16cdfe1d4ce9c4fea298bf58cd94dd430fce",
-  "notes": "Player: folder select par top bar/tabs/counts visible rehte hain (Gallery jaisa); Player top bar se search icon hataya. Share sender gallery: default Video filter, Video/Image/All selector, folders ke andar A-Z sorting, root album list media-type se filtered.",
+  "notes": "File sharing redesigned: ek hi tarika (sender 5GHz hotspot + receiver WiFi) with blocking permission gate before file selection. Faster and more stable sharing, with clearer progress and drop reason in logs.",
   "mandatory": false,
   "testers": []
 }
