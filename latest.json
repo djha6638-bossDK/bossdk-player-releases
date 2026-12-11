@@ -1,11 +1,11 @@
 {
-  "versionCode": 31,
+  "versionCode": 33,
   "versionName": "1.1.22",
-  "url": "https://github.com/djha6638-bossDK/bossdk-player-releases/releases/download/v1.1.22-31/bossdk-player-1.1.22-31.apk",
-  "sha256": "aaec6336646c264f04c0dec54c4b2847cc21386a311cefe222b766df5f06b32f",
+  "url": "https://github.com/djha6638-bossDK/bossdk-player-releases/releases/download/v1.1.22-33/bossdk-player-1.1.22-33.apk",
+  "sha256": "1516ce21429edbaa9661084bb63f37915301e65158066e92890c17b5205e02ef",
   "sizeBytes": 84952410,
   "certSha256": "a3b45b8b68619bb937e581068d5c16cdfe1d4ce9c4fea298bf58cd94dd430fce",
-  "notes": "File sharing redesigned: ek hi tarika (sender 5GHz hotspot + receiver WiFi) with blocking permission gate before file selection. Faster and more stable sharing, with clearer progress and drop reason in logs.",
+  "notes": "Sharing abhi default 2.4GHz hotspot par set hai (ek hi tarika: sender hotspot + receiver WiFi) with blocking permission gate. Receiver phone 2.4-only hai isliye 5GHz band abhi nahi khulta; future me 5GHz-wala receiver aane par shift hoga.",
   "mandatory": false,
   "testers": []
 }
